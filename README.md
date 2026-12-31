@@ -1,4 +1,4 @@
-# Starter for a new Aerofly FS 4 plane
+# Starter pack for new Aerofly FS 4 plane creation with AI
 
 What was learned while building an earlier add-on plane, for use with Claude Code in a new project, plus scripts that work for any plane.
 
